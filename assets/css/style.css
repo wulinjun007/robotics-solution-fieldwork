@@ -308,10 +308,13 @@ code { font-family: var(--mono); font-size: .9em; background: rgba(18,21,18,.07)
    04 WORKBENCH
    ========================================================================== */
 .method-grid { display: grid; grid-template-columns: 1.42fr .82fr; gap: 20px; align-items: stretch; }
-.sample-task { background: var(--paper-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; }
+.sample-task { background: var(--paper-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; display: flex; flex-direction: column; }
 .sample-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .sample-chip { font-family: var(--mono); font-size: 9.5px; letter-spacing: .06em; background: var(--ink); color: var(--paper); padding: 4px 8px; border-radius: 999px; }
 .sample-task h3 { margin: 10px 0 20px; font-size: clamp(21px, 2.3vw, 28px); font-weight: 650; letter-spacing: -.03em; line-height: 1.25; }
+.sample-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-size: 11.5px; color: var(--muted); }
+.sample-foot a { color: var(--orange-deep); text-decoration: underline; text-underline-offset: 3px; font-family: var(--mono); font-size: 10.5px; }
+.sample-foot-note { margin-left: auto; font-family: var(--mono); font-size: 9px; letter-spacing: .04em; }
 .sample-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .sc-label { display: inline-block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--orange-deep); border-bottom: 1px solid var(--orange); padding-bottom: 3px; margin-bottom: 9px; }
 .sample-cols ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
